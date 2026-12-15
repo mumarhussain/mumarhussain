@@ -4,7 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=22&pause=1200&color=00D4FF&center=true&vCenter=true&width=640&lines=Building+scalable+full-stack+products;React+%2B+Node.js+%2B+TypeScript;Designing+clean%2C+maintainable+systems;Shipping+AI-powered+applications)](https://git.io/typing-svg)
 
-<sub>Faisalabad, Pakistan &nbsp;•&nbsp; 3+ Years of Experience &nbsp;•&nbsp; Open to Opportunities</sub>
+<sub>Faisalabad, Pakistan &nbsp;•&nbsp; 4+ Years of Experience &nbsp;•&nbsp; Open to Opportunities</sub>
 
 <br/>
 
